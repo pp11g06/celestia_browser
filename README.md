@@ -9,7 +9,7 @@
 <br>
 
 <a href="https://github.com/pp11g06/celestia_browser/releases/latest">
-  <img src="https://img.shields.io/badge/⬇%20_DOWNLOAD_CELESTIA-8B7CF6?style=for-the-badge&labelColor=171522" alt="Download Celestia">
+  <img src="https://img.shields.io/badge/↓_DOWNLOAD_CELESTIA-8B7CF6?style=for-the-badge&labelColor=171522" alt="Download Celestia">
 </a>
 &nbsp;
 <a href="https://celestia.ppiig.xyz/">
@@ -32,26 +32,43 @@
 
 <div align="center">
 
-## Your next browsing experience.
+## A different way to experience the web.
 
-Celestia Browser의 공식 배포 공간입니다.
+Celestia Browser is built around a simple idea:
 
-최신 Windows 설치 파일부터 이전 버전의 릴리스 정보까지  
-필요한 모든 배포 정보를 이곳에서 확인할 수 있습니다.
+**Browsing should feel fast, comfortable, and effortless.**
+
+A clean interface, thoughtful features, and a focus on the essentials —  
+bringing a smoother experience to your everyday browsing.
+
+<br>
+
+<a href="https://celestia.ppiig.xyz/">Discover Celestia →</a>
 
 </div>
 
 <br>
 
+## ✦ The Celestia Experience
+
+| | Feature | Description |
+|:--:|:--|:--|
+| 🛡️ | **Privacy & Protection** | Ad and tracker blocking for a cleaner browsing experience. |
+| ⚡ | **Performance** | A Chromium-based browsing engine for familiar, responsive browsing. |
+| ◈ | **Clean Interface** | A modern interface designed to keep browsing simple and comfortable. |
+| 🔑 | **Password Manager** | Securely store and manage your saved passwords on your device. |
+| 🌐 | **Translation** | Translate web content with integrated translation capabilities. |
+| ↻ | **Automatic Updates** | Stay up to date with the latest Celestia releases. |
+
+<br>
+
 ## ↓ Get Celestia
 
-<table>
-<tr>
-<td width="100%" align="center">
+<div align="center">
 
 ### Celestia for Windows
 
-최신 버전의 Celestia Browser를 만나보세요.
+Get the latest official version and start exploring.
 
 <br>
 
@@ -61,51 +78,57 @@ Celestia Browser의 공식 배포 공간입니다.
 
 <br><br>
 
-<sub>Windows · Official Installer · Latest Release</sub>
+<sub>Windows · x64 · Official Installer</sub>
 
-</td>
-</tr>
-</table>
+</div>
 
-## What's inside?
+<br>
 
-| Category | Description |
+## What's included?
+
+This repository provides the official distribution files for Celestia Browser.
+
+| Package | Description |
 |:--|:--|
-| **Windows Installer** | 공식 설치 파일 배포 |
-| **Release Notes** | 버전별 업데이트 및 변경사항 |
-| **Auto Update** | 자동 업데이트용 메타데이터 |
+| **Windows Installer** | Official Celestia installation package |
+| **Release Notes** | Version history and update details |
+| **Update Metadata** | Metadata required for automatic updates |
 
-## Release Archive
+<br>
 
-이전 버전의 설치 파일과 업데이트 내역도 확인할 수 있습니다.
+## Release History
+
+Explore previous versions, installation packages, and detailed changelogs.
 
 <a href="https://github.com/pp11g06/celestia_browser/releases">View all releases →</a>
 
----
+<br>
 
-## Repository Information
+## About this Repository
 
-이 저장소는 Celestia Browser의 공식 배포 전용 저장소입니다.
+This is the official distribution repository for Celestia Browser.
 
-- 공개 배포 파일 및 설치 패키지
-- 버전별 릴리스 정보
-- 자동 업데이트 메타데이터
+It contains publicly available release assets and update-related metadata.
 
 **Source Code**
 
-애플리케이션 소스 코드는 이 저장소에 포함되어 있지 않습니다.
+The application's source code is not included in this repository.
+
+For more information about Celestia, visit the official website.
+
+<a href="https://celestia.ppiig.xyz/">celestia.ppiig.xyz</a>
 
 ---
 
 <div align="center">
 
-### CELestia
+## ✦ Celestia
 
 *Explore. Discover. Experience.*
 
 <br>
 
-<a href="https://celestia.ppiig.xyz/">Official Website</a>
+<a href="https://celestia.ppiig.xyz/">Website</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/pp11g06/celestia_browser/releases">Releases</a>
 
